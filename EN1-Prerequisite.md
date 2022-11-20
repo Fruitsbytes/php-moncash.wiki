@@ -1,4 +1,4 @@
-## [Prerequiste](#prerequisite)
+# [Prerequiste](#prerequisite)
 
 In order to interact with Digicel's API, you need to retrieve the credentials for your business application.
 
