@@ -32,15 +32,15 @@ MONCASH_CLIENT_SECRET="<your-client-secret>"
 MONCASH_BUSINESS_KEY="<yourbuisiness-key>"
 #[ExpectedValues(['sandbox', 'production'])] Default: 'sandbox'
 MONCASH_MODE="sandbox"
-# Enum: en, fr, ht. Defualt 'en' 
+# Enum: en, fr, ht. Default 'en' 
 MONCASH_LANG="en"
 
 ```
 
 
-##  Override global environment
+##  Override the global environment
 
-At anytime you can override the default configuration that is set in `.env` file.
+At any time you can override the default configuration that is set in `.env` file.
 
 ```php
 use Fruitsbytes\PHP\MonCash\Configuration\Configuration;
@@ -64,13 +64,13 @@ $monCash = new Client(["lang"=>"fr"]);
 
 ```
 
-## Use third party Secret manager (`Advanced`)
+## Use third-party Secret manager (`Advanced`)
 
 <table>
     <tr>
         <td>🧙</td>
         <td>
-        <small> <u>This configuration is optional and requieres a level of mastery of external library/SDK, but can greatly
+        <small> <u>This configuration is optional and requires a level of mastery of some external library/SDK, but can greatly
 improve the Application security if implemented
 correctly.</u></small>
         </td>
@@ -78,12 +78,12 @@ correctly.</u></small>
 </table>
 
 
-It is not recomanded to keep application API keys, passwords, certificates, and other sensitive data in the repository.
-For this reason Many cloud providers offer secret manager to help mitigate secret exposition.
+It is not recommended to keep application API keys, passwords, certificates, and other sensitive data in the repository.
+For this reason, Many cloud providers offer secret managers to help mitigate secret exposition.
 
-The general idea is to set the `host` environment variables via a secure and authorized access to the a `vault`. Based
+The general idea is to set the `host` environment variables via secure and authorized access to a `vault`. Based
 on
-the various implementations from the providers, we can use a uniform approch. Some strategy class are available:
+the various implementations from the providers, we can use a uniform approach. Some strategy classes are available:
 
 | Name                                                                           | Provider                                                                                                                        | Implementation Status |
 |--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|:---------------------:|
@@ -109,4 +109,24 @@ MONCASH_TOKEN_MACHINE="Fruitsbytes\\PHP\\MonCash\\Strategy\\TokenMachine\\MySQLT
 MONCASH_SECRET_MANAGER="Fruitsbytes\\PHP\\MonCash\\Strategy\\SecretManager\\GCPSecretManager"
 
 ```
+
+
+<table  width="100%">
+<thead>
+    <tr>
+      <th width="800px" align="left"><kbd>Previous</kbd></th>
+      <th width="800px" align="right"><kbd>Next</kbd></th>
+    </tr>
+  </thead>
+<tbody   width="100%">
+<tr>
+<td align="left">
+<a href="../wiki/EN2-Installation">◄ Installation</a>
+</td>
+<td align="right">
+<a href="../wiki/EN4-Create-a-payment">Create a payment ►</a>
+</td>
+</tr>
+<tbody>
+</table>
 
