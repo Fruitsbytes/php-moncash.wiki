@@ -10,12 +10,21 @@ To create and manage your credentials:
 3) Retrieve the `clientID` and `clientSecret` to interact with the API
 4) Retrieve the `BusinessKey`
 
-> 💥 <small>IMPORTANT security note:</small>
-> <p><small>Save your business secret in a secure place. Do not share the file containing the secret. Change the secret from time to time.:  </small></p>
-> <ul>
-> <li><small>exclude `.env` from Git commits  </small></li>
-> <li><small>Use a third-party Secret manager /Vault to store the secret, for example: GCP Secret Manager</small></li>
-> </ul>
->
+You can use the **sandbox** to do tests.
+
+Once completed testing contact the Digicel MonCash Business services team via email at `MFS_B.Services@digicelgroup.com`
+in order to move to production/live and get the production credentials. 
+
+⚠ These credentials will interact with the real-world wallets (yours and your client's).
+
+
+💥 <small>IMPORTANT security note:</small>
+<p><small>Save your business secret in a secure place. Do not share the file containing the secret. Change the secret from time to time.:  </small></p>
+<ul>
+<li><small>exclude <code>.env</code> from Git commits  </small></li>
+<li><small>Use a third-party Secret manager/Vault to store the secret, for example, GCP Secret Manager</small></li>
+<li>...</li>
+</ul>
+
 
 ---
