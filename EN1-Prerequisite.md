@@ -27,4 +27,21 @@ in order to move to production/live and get the production credentials.
 </ul>
 
 
----
+<table  width="100%">
+<thead>
+    <tr>
+      <th width="800px" align="left"><kbd>Previous</kbd></th>
+      <th width="800px" align="right"><kbd>Next</kbd></th>
+    </tr>
+  </thead>
+<tbody   width="100%">
+<tr>
+<td align="left">
+<a href="../EN0-Introduction">◄ Introduction</a>
+</td>
+<td align="right">
+<a href="../EN3-Configuration">Configuration ►</a>
+</td>
+</tr>
+<tbody>
+</table>
