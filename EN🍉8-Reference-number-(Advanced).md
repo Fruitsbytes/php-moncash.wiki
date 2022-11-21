@@ -17,10 +17,10 @@
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN7-Authentication-Verification-(Advanced)">◄ <code>Advanced</code> Authentication & Verification</a>
+<a href="../wiki/EN🍉7-Authentication-Verification-(Advanced)">◄ <code>Advanced</code> Authentication & Verification</a>
 </td>
 <td align="right">
-<a href="../wiki/EN9-Secret-manager-and-security-(Advanced)"><code>Advanced</code> Secret Manager & Security ►</a>
+<a href="../wiki/EN🍉9-Secret-manager-and-security-(Advanced)"><code>Advanced</code> Secret Manager & Security ►</a>
 </td>
 </tr>
 <tbody>
