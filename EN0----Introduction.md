@@ -40,7 +40,7 @@ This is a library to facilitate Digicel MonCash mobile money integration on your
 
 </td>
 <td align="right">
-<a href="../EN2-Prerequisite">Prerequisite ►</a>
+<a href="../wiki/EN2-Prerequisite">Prerequisite ►</a>
 </td>
 </tr>
 <tbody>
