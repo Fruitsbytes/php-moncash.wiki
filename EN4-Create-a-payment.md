@@ -1,8 +1,8 @@
 # Create a Payment
 
-## Authentication
+## Order ID
 
-## Authorization
+## Amount
 
 ## Payment
 
