@@ -49,10 +49,10 @@ composer install
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../EN1-Prerequisite">◄ Prerequisite</a>
+<a href="../wiki/EN1-Prerequisite">◄ Prerequisite</a>
 </td>
 <td align="right">
-<a href="../EN2-Configuration">Configuration ►</a>
+<a href="../wiki/EN2-Configuration">Configuration ►</a>
 </td>
 </tr>
 <tbody>
