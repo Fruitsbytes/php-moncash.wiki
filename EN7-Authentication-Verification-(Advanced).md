@@ -15,7 +15,7 @@
 <a href="../wiki/EN6-Button">◄ Button</a>
 </td>
 <td align="right">
-<a href="../wiki/EN7-Reference-number-(Advanced)"><code>Advanced</code> Reference number ►</a>
+<a href="../wiki/EN8-Reference-number-(Advanced)"><code>Advanced</code> Reference number ►</a>
 </td>
 </tr>
 <tbody>
