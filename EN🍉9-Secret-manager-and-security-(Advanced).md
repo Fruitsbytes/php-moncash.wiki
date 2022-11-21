@@ -22,7 +22,7 @@
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN8-Reference-number-(Advanced)">◄ <code>Advanced</code> Reference Number</a>
+<a href="../wiki/EN🍉8-Reference-number-(Advanced)">◄ <code>Advanced</code> Reference Number</a>
 </td>
 <td align="right">
 <a href="../wiki/EN🥝10-Merchant-CashIO-(Merchant)"><code>Merchant</code> Merchant Cash-IO ►</a>
