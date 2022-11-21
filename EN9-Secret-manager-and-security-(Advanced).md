@@ -25,7 +25,7 @@
 <a href="../wiki/EN8-Reference-number-(Advanced)">◄ <code>Advanced</code> Reference Number</a>
 </td>
 <td align="right">
-<a href="../wiki/EN10-Merchant-CashIO-(Merchant)"><code>Merchant</code> Merchant Cash-IO ►</a>
+<a href="../wiki/EN🥝10-Merchant-CashIO-(Merchant)"><code>Merchant</code> Merchant Cash-IO ►</a>
 </td>
 </tr>
 <tbody>
