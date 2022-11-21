@@ -14,9 +14,9 @@ Welcome to the php-moncash wiki!
 
 
 
-[en]: https://github.com/Fruitsbytes/php-moncash/wiki/EN0----Introduction "English Wiki"
+[en]: https://github.com/Fruitsbytes/php-moncash/wiki/EN0-Introduction "English Wiki"
 
-[fr]: https://github.com/Fruitsbytes/php-moncash/wiki/FR0----Introduction "Traduction française du Wiki"
+[fr]: https://github.com/Fruitsbytes/php-moncash/wiki/FR0-Introduction "Traduction française du Wiki"
 
-[ht]: https://github.com/Fruitsbytes/php-moncash/wiki/HT0----Introdiksyon "Tradiksyon kreyòl WIki a"
+[ht]: https://github.com/Fruitsbytes/php-moncash/wiki/HT0-Introdiksyon "Tradiksyon kreyòl WIki a"
 
