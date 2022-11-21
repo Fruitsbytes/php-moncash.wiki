@@ -12,7 +12,7 @@ wallet-to-wallet
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/wiki/EN11-Phone-Validation-(Advanced)">◄ <code>Advanced</code> EN11 Phone Validation (Advanced) </a>
+<a href="../wiki/EN11-Phone-Validation-(Advanced)">◄ <code>Advanced</code> EN11 Phone Validation (Advanced) </a>
 </td>
 <td align="right">
 
