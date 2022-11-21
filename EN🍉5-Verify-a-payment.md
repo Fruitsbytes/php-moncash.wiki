@@ -10,10 +10,10 @@
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN4-Create-a-payment">◄ Create a Payment</a>
+<a href="../wiki/EN🍉4-Create-a-payment">◄ Create a Payment</a>
 </td>
 <td align="right">
-<a href="../wiki/EN6-Button">Button ►</a>
+<a href="../wiki/EN🍉6-Button">Button ►</a>
 </td>
 </tr>
 <tbody>
