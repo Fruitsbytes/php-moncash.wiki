@@ -18,10 +18,10 @@
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/wiki/EN10-Merchant-CashIO-(Merchant)">◄ <code>Merchant</code> Merchant Cash-IO </a>
+<a href="../wiki/wiki/EN🥝10-Merchant-CashIO-(Merchant)">◄ <code>Merchant</code> Merchant Cash-IO </a>
 </td>
 <td align="right">
-<a href="../wiki/EN12-Transfer">Transfer ►</a>
+<a href="../wiki/EN🥝12-Transfer">Transfer ►</a>
 </td>
 </tr>
 <tbody>
