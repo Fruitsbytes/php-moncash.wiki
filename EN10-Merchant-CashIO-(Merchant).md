@@ -1,15 +1,10 @@
-# Secret manager and security
+# What is the Merchant gateway?
 
-<code>Advanced</code>
-
-## Security
+<code>Merchant</code>
 
 
-## Secret Management
-
-
-## Implementing SecretManager
-
+* Cash-In
+* Cash-out
 
 
 <table  width="100%">
@@ -22,10 +17,10 @@
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN8-Reference-number-(Advanced)">◄ <code>Advanced</code> Authentication & Verification</a>
+<a href="../wiki/EN9-Secret-manager-and-security-(Advanced)">◄ <code>Advanced</code> Secret manager and security</a>
 </td>
 <td align="right">
-<a href="../wiki/EN10-Merchant-CashIO-(Merchant)"><code>Merchant</code> Merchant Cash-IO ►</a>
+<a href="../wiki/EN11-Phone-Validation-(Advanced)"><code>Advanced</code> Phone Validation ►</a>
 </td>
 </tr>
 <tbody>
