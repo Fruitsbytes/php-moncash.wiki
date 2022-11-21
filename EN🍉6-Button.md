@@ -11,10 +11,10 @@
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN5-Verify-a-payment">◄ Verify a payment</a>
+<a href="../wiki/EN🍉5-Verify-a-payment">◄ Verify a payment</a>
 </td>
 <td align="right">
-<a href="../wiki/EN7-Authentication-Verification-(Advanced)"><code>Advanced</code> Authentication & Verification ►</a>
+<a href="../wiki/EN🍉7-Authentication-Verification-(Advanced)"><code>Advanced</code> Authentication & Verification ►</a>
 </td>
 </tr>
 <tbody>
