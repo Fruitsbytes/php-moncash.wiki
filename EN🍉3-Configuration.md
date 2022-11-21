@@ -121,10 +121,10 @@ MONCASH_SECRET_MANAGER="Fruitsbytes\\PHP\\MonCash\\Strategy\\SecretManager\\GCPS
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN2-Installation">◄ Installation</a>
+<a href="../wiki/EN🍉2-Installation">◄ Installation</a>
 </td>
 <td align="right">
-<a href="../wiki/EN4-Create-a-payment">Create a payment ►</a>
+<a href="../wiki/EN🍉4-Create-a-payment">Create a payment ►</a>
 </td>
 </tr>
 <tbody>
