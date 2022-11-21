@@ -40,7 +40,7 @@ in order to move to production/live and get the production credentials.
 <a href="../EN0-Introduction">◄ Introduction</a>
 </td>
 <td align="right">
-<a href="../EN3-Configuration">Configuration ►</a>
+<a href="../EN2-Installation">Installation ►</a>
 </td>
 </tr>
 <tbody>
