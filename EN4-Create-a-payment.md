@@ -19,7 +19,7 @@
 <a href="../wiki/EN3-Configuration">◄ Configuration</a>
 </td>
 <td align="right">
-<a href="../wiki/EN5-Very-a-payment">Verify a payment ►</a>
+<a href="../wiki/EN5-Verify-a-payment">Verify a payment ►</a>
 </td>
 </tr>
 <tbody>
