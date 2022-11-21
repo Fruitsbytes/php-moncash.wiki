@@ -37,10 +37,10 @@ in order to move to production/live and get the production credentials.
 <tbody   width="100%">
 <tr>
 <td align="left">
-<a href="../wiki/EN0-Introduction">◄ Introduction</a>
+<a href="../wiki/EN🍉0-Introduction">◄ Introduction</a>
 </td>
 <td align="right">
-<a href="../wiki/EN2-Installation">Installation ►</a>
+<a href="../wiki/EN🍉2-Installation">Installation ►</a>
 </td>
 </tr>
 <tbody>
