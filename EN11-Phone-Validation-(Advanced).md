@@ -21,7 +21,7 @@
 <a href="../wiki/wiki/EN10-Merchant-CashIO-(Merchant)">◄ <code>Merchant</code> Merchant Cash-IO </a>
 </td>
 <td align="right">
-<a href="../wiki/wiki/EN12-Transfer">Transfer ►</a>
+<a href="../wiki/EN12-Transfer">Transfer ►</a>
 </td>
 </tr>
 <tbody>
